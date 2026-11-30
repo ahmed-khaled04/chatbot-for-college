@@ -1,0 +1,53 @@
+# --- Claude Code (local only, never commit) ---
+CLAUDE.md
+CLAUDE.local.md
+PLAN.md
+.claude/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# --- Data (download/regenerate, don't commit) ---
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# --- Models / artifacts ---
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.faiss
+*.joblib
+*.pkl
+mlruns/
+wandb/
+lightning_logs/
+
+# --- HF / caches ---
+.cache/
+hf_cache/
+
+# --- OS / editors ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# --- Streamlit secrets ---
+.streamlit/secrets.toml

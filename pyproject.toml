@@ -1,0 +1,47 @@
+[project]
+name = "chatbot-college"
+version = "0.1.0"
+description = "Retrieval-based chatbot that answers college-subject questions (AMIT Data Science & AI Diploma graduation project)"
+readme = "README.md"
+authors = [
+    { name = "ahmed-khaled04", email = "ahmed1blackops8@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "bert-score>=0.3.13",
+    "datasets>=5.2.0",
+    "evaluate>=0.4.6",
+    "faiss-cpu>=1.16.0",
+    "imbalanced-learn>=0.14.2",
+    "joblib>=1.6.0",
+    "matplotlib>=3.11.2",
+    "nltk>=3.10.4",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "rouge-score>=0.1.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "sentence-transformers>=6.3.0",
+    "sentencepiece>=0.2.3",
+    "streamlit>=1.67.0",
+    "torch>=2.15.0",
+    "tqdm>=4.70.1",
+    "transformers>=5.24.1",
+    "wordcloud>=1.9.6",
+]
+
+[project.scripts]
+chatbot-college = "chatbot_college:main"
+
+[build-system]
+requires = ["uv_build>=0.11.26,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
