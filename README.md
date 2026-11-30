@@ -1,6 +1,7 @@
 # College Subjects Chatbot
 
 AMIT Data Science & AI Diploma graduation project: a chatbot that answers questions on college subjects. It classifies each question into a subject, then retrieves an answer from a semantic index. See [PLAN.md](PLAN.md) for the plan, progress and decisions.
+
 ## Setup
 
 ```bash
