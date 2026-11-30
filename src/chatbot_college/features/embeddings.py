@@ -5,6 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import numpy as np
+import pandas as pd
 import torch
 
 DEFAULT_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
@@ -46,3 +47,15 @@ def embed(
         cache_path.parent.mkdir(parents=True, exist_ok=True)
         np.save(cache_path, emb)
     return emb
+
+
+def align_embeddings(
+    subset: pd.DataFrame, full: pd.DataFrame, emb_full: np.ndarray
+) -> np.ndarray:
+    """Rows of `emb_full` (aligned with `full`) matching `subset` on (source, source_id)."""
+    key = ["source", "source_id"]
+    pos = full[key].astype(str).assign(_pos=np.arange(len(full)))
+    m = subset[key].astype(str).merge(pos, on=key, how="left", validate="one_to_one")
+    if m["_pos"].isna().any():
+        raise KeyError(f"{m['_pos'].isna().sum()} rows of subset not found in full")
+    return emb_full[m["_pos"].to_numpy(dtype=int)]
