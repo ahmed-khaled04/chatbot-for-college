@@ -14,3 +14,7 @@ SEED = 42
 
 SUBJECTS = ["physics", "chemistry", "biology", "math", "cs"]
 SCHEMA = ["question", "answer", "subject", "topic", "sub_topic", "source"]
+
+# Step 5b / 6 decisions
+MAX_QUESTION_WORDS = 32  # classifier input cap (leakage vs content experiment)
+IMBALANCE_STRATEGY = "smote"  # train split only; see notebooks/06_imbalance.ipynb
