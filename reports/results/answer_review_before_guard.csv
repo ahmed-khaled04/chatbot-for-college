@@ -1,0 +1,56 @@
+qid,correct,relevant,grounded,note
+q011,,,,Abstained.
+q012,,,,Abstained.
+q013,,,,Abstained.
+q014,,,,Abstained.
+q015,,,,Abstained.
+q016,,,,Abstained.
+q017,,,,Abstained.
+q018,,,,Abstained.
+q019,,,,Abstained.
+q020,,,,Abstained.
+q031,0,1,1,Explains covalent bonding and omits the ionic contrast.
+q032,,,,Abstained.
+q033,0,1,1,Restates the rate trend and omits the activation-energy explanation.
+q034,,,,Abstained.
+q035,1,1,1,Connects the polar O-H bonds and bent geometry to molecular polarity.
+q036,1,1,1,Gives the shift toward products and consumption of reactant.
+q037,,,,Abstained.
+q038,,,,Abstained.
+q039,,,,Abstained.
+q040,,,,Abstained.
+q051,0,1,1,Compares cell number and variation but omits the haploid outcome.
+q052,1,1,1,Identifies translation and protein synthesis.
+q053,1,1,1,Connects survival and reproduction to inheritance across generations.
+q054,0,1,1,States that both matter for energy and omits their distinct functions.
+q055,1,1,1,Explains xylem water and mineral transport from roots to shoots.
+q056,1,1,1,Identifies reduction of activation energy.
+q057,,,,Abstained.
+q058,,,,Abstained.
+q059,0,1,1,Gives generic thermoregulation and omits the direction of a negative-feedback response.
+q060,,,,Abstained.
+q071,,,,Abstained.
+q072,0,0,0,Copies the derivative for 5x cubed rather than x cubed.
+q073,,,,Abstained.
+q074,,,,Abstained.
+q075,,,,Abstained.
+q076,,,,Abstained.
+q077,,,,Abstained.
+q078,0,1,0,"Returns 13 but adds centimetres, which the student question did not specify."
+q079,,,,Abstained.
+q080,,,,Abstained.
+q091,,,,Abstained.
+q092,,,,Abstained.
+q093,0,1,1,Mentions pointers and omits the direct base-plus-offset calculation.
+q094,0,1,1,Describes sharing within a process and omits the comparison to separate processes.
+q095,,,,Abstained.
+q096,0,0,0,Answers yes to the source example and omits the general cycle condition.
+q097,,,,Abstained.
+q098,,,,Abstained.
+q099,0,1,1,Does not explain repeated subproblems and reuse.
+q100,,,,Abstained.
+q106,,,,Abstained.
+q107,,,,Abstained.
+q108,,,,Abstained.
+q109,,,,Abstained.
+q110,,,,Abstained.

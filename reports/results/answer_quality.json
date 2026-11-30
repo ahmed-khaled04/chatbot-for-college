@@ -1,0 +1,54 @@
+{
+  "final_queries": 55,
+  "in_scope": 50,
+  "out_of_scope": 5,
+  "in_scope_delivered": 21,
+  "in_scope_abstentions": 29,
+  "outside_abstentions": 5,
+  "modes": {
+    "insufficient": 34,
+    "generated": 21
+  },
+  "correct_delivered": 19,
+  "relevant_delivered": 21,
+  "grounded_delivered": 17,
+  "by_subject": {
+    "physics": {
+      "questions": 10,
+      "delivered": 0,
+      "correct": 0,
+      "relevant": 0,
+      "grounded": 0
+    },
+    "chemistry": {
+      "questions": 10,
+      "delivered": 6,
+      "correct": 6,
+      "relevant": 6,
+      "grounded": 5
+    },
+    "biology": {
+      "questions": 10,
+      "delivered": 7,
+      "correct": 7,
+      "relevant": 7,
+      "grounded": 7
+    },
+    "math": {
+      "questions": 10,
+      "delivered": 1,
+      "correct": 1,
+      "relevant": 1,
+      "grounded": 1
+    },
+    "cs": {
+      "questions": 10,
+      "delivered": 7,
+      "correct": 5,
+      "relevant": 7,
+      "grounded": 4
+    }
+  },
+  "rougeL_F1_delivered": 0.17770918135262528,
+  "bertscore_F1_minilm_layer6_delivered": 0.5287054777145386
+}

@@ -73,7 +73,7 @@ def embed(
         texts,
         batch_size=batch_size,
         normalize_embeddings=True,
-        show_progress_bar=True,
+        show_progress_bar=len(texts) > batch_size,
         convert_to_numpy=True,
     ).astype(np.float32)
 

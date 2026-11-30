@@ -1,0 +1,29 @@
+{
+  "tfidf": {
+    "questions": 50,
+    "questions_with_judged_evidence": 32,
+    "recall_at_1": 0.04444,
+    "recall_at_5": 0.34462,
+    "mrr_at_5": 0.27031,
+    "hit_at_1_all_questions": 0.08,
+    "hit_at_5_all_questions": 0.32
+  },
+  "minilm": {
+    "questions": 50,
+    "questions_with_judged_evidence": 32,
+    "recall_at_1": 0.34427,
+    "recall_at_5": 0.73698,
+    "mrr_at_5": 0.65469,
+    "hit_at_1_all_questions": 0.36,
+    "hit_at_5_all_questions": 0.54
+  },
+  "automatic_with_threshold": {
+    "questions": 50,
+    "questions_with_judged_evidence": 32,
+    "recall_at_1": 0.25017,
+    "recall_at_3": 0.40677,
+    "mrr_at_3": 0.4375,
+    "hit_at_1_all_questions": 0.24,
+    "hit_at_3_all_questions": 0.34
+  }
+}

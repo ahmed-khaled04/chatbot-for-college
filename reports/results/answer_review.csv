@@ -1,0 +1,56 @@
+qid,correct,relevant,grounded,note
+q011,,,,Abstained.
+q012,,,,Abstained.
+q013,,,,Abstained.
+q014,,,,Abstained.
+q015,,,,Abstained.
+q016,,,,Abstained.
+q017,,,,Abstained.
+q018,,,,Abstained.
+q019,,,,Abstained.
+q020,,,,Abstained.
+q031,1,1,1,Contrasts electron sharing with transfer.
+q032,,,,Abstained.
+q033,1,1,1,Connects higher temperature to more energetic and effective collisions.
+q034,,,,Abstained.
+q035,1,1,1,Connects polar bonds and bent geometry to molecular polarity.
+q036,1,1,1,States the equilibrium shift and consumption of added reactant.
+q037,1,1,0,"Correct comparison, but the cited record gives only a relative acid ranking."
+q038,1,1,1,Explains conservation of atoms and the effect of balancing coefficients.
+q039,,,,Abstained.
+q040,,,,Abstained.
+q051,1,1,1,"Includes both cell counts, ploidy change, and variation."
+q052,1,1,1,Explains mRNA translation into a polypeptide.
+q053,1,1,1,Explains inheritance and heritable traits changing in frequency.
+q054,1,1,1,Explains energy storage in sugars and ATP release by respiration.
+q055,1,1,1,Explains transport of water and minerals from roots.
+q056,1,1,1,Explains reduction of activation energy.
+q057,,,,Abstained.
+q058,,,,Abstained.
+q059,1,1,1,Gives opposing heating and cooling responses with examples.
+q060,,,,Abstained.
+q071,,,,Abstained.
+q072,,,,Abstained.
+q073,,,,Abstained.
+q074,,,,Abstained.
+q075,1,1,1,Gives 24. The cited four-unit factorial calculation transfers to four distinct books.
+q076,,,,Abstained.
+q077,,,,Abstained.
+q078,,,,Abstained.
+q079,,,,Abstained.
+q080,,,,Abstained.
+q091,,,,Abstained.
+q092,,,,Abstained.
+q093,0,1,1,Repeats a source explanation that fails to state the base-plus-offset calculation.
+q094,1,1,0,Identifies shared address space and thread-local execution state. The introductory lifecycle claim is unsupported.
+q095,1,1,1,Describes merging by taking the smaller front element until both inputs are exhausted.
+q096,1,1,0,Describes a path returning to its start. The cited answer offers a specific example without the general definition.
+q097,1,1,0,Explains list traversal versus direct indexing. The source supports the list example only.
+q098,,,,Abstained.
+q099,0,1,1,Offers generic algorithm-design context and omits reusing overlapping subproblems.
+q100,1,1,1,States that ordering follows priority and explains tie handling.
+q106,,,,Abstained.
+q107,,,,Abstained.
+q108,,,,Abstained.
+q109,,,,Abstained.
+q110,,,,Abstained.

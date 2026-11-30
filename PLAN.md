@@ -4,13 +4,15 @@ AMIT Data Science & AI Diploma · Graduation Project · 4 weeks · 2 members
 
 ## Implementation record
 
-The starting assessment and the frozen independent question set were committed in `4180d0a`. The rebuild pins five dataset revisions and the MiniLM revision. Executed copies of the historical notebooks go to the local rebuild cache. The generator for this implementation is the existing local Ollama `llama3.1:8b` model. The tables below describe the earlier plan and its recorded experiments.
+The starting assessment and the frozen independent question set were committed in `4180d0a`. The rebuild pins five dataset revisions and the MiniLM revision. Executed copies of the historical notebooks go to the local rebuild cache. The original planning decisions are retained in the decisions log.
 
 The rebuild reproduced 140,010 raw and 132,407 cleaned records. The split contained 92,685 training, 19,861 validation, and 19,861 test rows. No group crossed a split. The test-to-train cosine check at 0.93 found zero matches, compared with 19.23% under the historical random-split check.
 
 Step 6 reproduced the validation Physics recall increase from 91.82% to 93.49%. Step 7 selected TF-IDF with Linear SVM after five group-aware folds. Mean macro-F1 was 0.9791. Validation macro-F1 rose from 0.9611 at 9,635 training rows to 0.9819 at 92,685 rows. A fresh process reproduced all 20 saved probe predictions. The MiniLM MLP reached the 40-iteration cap in each fold.
 
 Step 8 measured 98.26% accuracy, 0.9791 macro-F1, and 0.9991 macro one-vs-rest AUC on the held-out corpus. Independent-question accuracy was 32/50. Applying the same forum greeting and sign-off to those questions reduced accuracy to 10/50. These results are recorded in the [classification report](reports/final_evaluation.md).
+
+The answering pipeline uses a training-only MiniLM index and Ollama `llama3.1:8b`. The development set selected a 0.56 threshold. On final queries with the expected subject supplied, MiniLM had a 54% top-five hit rate and TF-IDF had 32%. The release replay answered 21/50 in-scope questions. The review marked 19 correct and 17 fully grounded. All five out-of-scope questions received an abstention. The first run and the revised worked-example checks are documented in the [project report](reports/project_report.md).
 
 ## 1. Goal
 
@@ -35,8 +37,8 @@ text cleaning (same pipeline as training; classifier sees the first 32 words)
 top-k similar Q&A pairs ──► similarity < threshold ? "I'm not sure", plus closest topics
    │
    ▼
-[Model C] Local generator (flan-t5-base) writes the answer from question + top-k context (RAG)
-   │        (falls back to the top retrieved answer if generation is empty or slow)
+[Model C] Local Ollama generator writes the answer from question + top-k context (RAG)
+   │        (shows the retrieved source answer when generation is unavailable)
    ▼
 Streamlit chat UI (answer + retrieved sources)
 ```
@@ -82,9 +84,9 @@ Why this design:
 
 | Role | Baseline | Final candidates |
 |---|---|---|
-| Subject classifier | Dummy (majority), TF-IDF + MultinomialNB | `all-MiniLM-L6-v2` embeddings (32-word input) + LogReg / MLP, trained on SMOTE-balanced train split |
-| Retriever | TF-IDF cosine | `all-MiniLM-L6-v2` + exact cosine top-k in torch (FAISS dropped: its libomp clashes with torch on macOS) |
-| Generator | Return top-1 retrieved answer | `google/flan-t5-base` prompted with question + top-k context; evaluated with ROUGE-L / BERTScore against the reference answers |
+| Subject classifier | Dummy majority and TF-IDF Multinomial Naive Bayes | TF-IDF Linear SVM on the cleaned 32-word input |
+| Retriever | TF-IDF cosine | Exact cosine search over `all-MiniLM-L6-v2` training embeddings |
+| Generator | Return top retrieved answer | Local Ollama Llama 3.1 8B with a verified supporting quote and explicit abstention |
 
 ## 6. Repo layout
 
@@ -95,9 +97,9 @@ src/chatbot_college/
     config.py    paths, seed, decisions (MAX_QUESTION_WORDS, IMBALANCE_STRATEGY)
     data/        load.py, duplicates.py, missing.py, outliers.py, clean.py, split.py
     features/    text_stats.py, embeddings.py, similarity.py
-    models/      imbalance.py  (+ classifier.py, retriever.py, generator.py to come)
-    bot.py       end-to-end answer(question) pipeline (to come)
-app/streamlit_app.py            # (to come)
+    models/      imbalance.py, classifier.py, retriever.py, generator.py
+    bot.py       end-to-end answer(question, subject=None) pipeline
+app/streamlit_app.py            # local student interface
 models/          # saved models, gitignored
 reports/figures/ # plots for the presentation
 tests/
@@ -112,12 +114,11 @@ Rebuild the data: `uv run python -m chatbot_college.data.load`, then run noteboo
 | **0** | Plan, uv environment, repo, `.gitignore` | ✅ done |
 | **1** | Datasets, loader + unified schema, steps 1–3 | ✅ done |
 | **2** | Steps 4–6, cleaning pipeline, group-aware split | ✅ done |
-| **3** | Baseline + final classifier, step 7 diagnostics, retriever, flan-t5 RAG prototype, step 8 evaluation | ⏳ next |
+| **3** | Subject classifier, Steps 7–8, retrieval benchmark, local answering system | ✅ done |
 | **4** | `bot.py` + Streamlit UI, threshold tuning, generator evaluation (ROUGE/BERTScore), README, slides, demo video, buffer | ⏳ |
 
 **Open items**
-- Hand-written, style-neutral test questions (about 20 per subject) to confirm the classifier isn't relying on style. These are best written by the team.
-- Credit the dataset licenses in the README.
+- Collect a larger student-authored benchmark and prioritize short Physics and Mathematics questions. The current set contains 20 independently phrased assistant-authored questions per subject.
 - Assign team members to roles A and B.
 
 **Team of 2:**

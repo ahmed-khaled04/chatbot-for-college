@@ -1,0 +1,27 @@
+{
+  "method": "minilm",
+  "threshold": 0.56,
+  "development": {
+    "tfidf": {
+      "questions": 50,
+      "questions_with_judged_evidence": 39,
+      "recall_at_1": 0.07058,
+      "recall_at_5": 0.45725,
+      "mrr_at_5": 0.35128,
+      "hit_at_1_all_questions": 0.18,
+      "hit_at_5_all_questions": 0.48
+    },
+    "minilm": {
+      "questions": 50,
+      "questions_with_judged_evidence": 39,
+      "recall_at_1": 0.17054,
+      "recall_at_5": 0.71262,
+      "mrr_at_5": 0.5688,
+      "hit_at_1_all_questions": 0.32,
+      "hit_at_5_all_questions": 0.66
+    }
+  },
+  "index_sha256": "a90529ebd8299cf4a6b230e9c80cc018c0f9f583d72cf7edb677ac2a126f9ddd",
+  "benchmark_sha256": "9952897e719dd568ca82e8357448272e0db8219a531fb73d299b93e5dab3ca8f",
+  "development_pool_sha256": "b669b52dd0ba052e946215e81b684657630b84475eb8b8db62c6de0e41268c22"
+}
