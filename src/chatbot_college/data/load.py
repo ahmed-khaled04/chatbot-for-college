@@ -26,6 +26,13 @@ CAMEL_SUBJECTS = ["physics", "chemistry", "biology", "math"]
 
 CS_REPO = "flax-sentence-embeddings/stackexchange_titlebody_best_voted_answer_jsonl"
 CS_FILE = "cs.stackexchange.com.jsonl.gz"
+REVISIONS = {
+    "math": "c1b9a23cfbb77b34668df5705b6e8832a06046c1",
+    "physics": "a7a962cb4da69bc7c9d1a41231066cffc5eec93d",
+    "chemistry": "16b27e68de06f5ae6958111834efb7a90a8b8d81",
+    "biology": "47548972e88339ce263dd4b3efe234cfebfbbd64",
+    "cs": "5ce5373dcaed72457e1b61860d7368dca0f10179",
+}
 
 QA_PATH = INTERIM_DIR / "qa.parquet"
 
@@ -39,6 +46,7 @@ def download_camel(subject: str) -> Path:
         hf_hub_download(
             repo_id=f"camel-ai/{subject}",
             filename=f"{subject}.zip",
+            revision=REVISIONS[subject],
             repo_type="dataset",
             local_dir=RAW_DIR / "camel-ai" / subject,
         )
@@ -51,6 +59,7 @@ def download_cs() -> Path:
         hf_hub_download(
             repo_id=CS_REPO,
             filename=CS_FILE,
+            revision=REVISIONS["cs"],
             repo_type="dataset",
             local_dir=RAW_DIR / "stackexchange",
         )

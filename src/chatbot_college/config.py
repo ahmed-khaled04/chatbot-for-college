@@ -1,5 +1,6 @@
 """Project-wide paths and constants."""
 
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -8,7 +9,8 @@ RAW_DIR = DATA_DIR / "raw"
 INTERIM_DIR = DATA_DIR / "interim"
 PROCESSED_DIR = DATA_DIR / "processed"
 MODELS_DIR = ROOT / "models"
-FIGURES_DIR = ROOT / "reports" / "figures"
+FIGURES_DIR = Path(os.environ.get("COLLEGE_FIGURES_DIR", ROOT / "reports" / "figures"))
+RESULTS = ROOT / "reports" / "results"
 
 SEED = 42
 

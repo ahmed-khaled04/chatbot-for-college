@@ -2,6 +2,12 @@
 
 AMIT Data Science & AI Diploma · Graduation Project · 4 weeks · 2 members
 
+## Implementation record
+
+The starting assessment and the frozen independent question set were committed in `4180d0a`. The rebuild pins five dataset revisions and the MiniLM revision. Executed copies of the historical notebooks go to the local rebuild cache. The generator for this implementation is the existing local Ollama `llama3.1:8b` model. The tables below describe the earlier plan and its recorded experiments.
+
+The rebuild reproduced 140,010 raw and 132,407 cleaned records. The split contained 92,685 training, 19,861 validation, and 19,861 test rows. No group crossed a split. The test-to-train cosine check at 0.93 found zero matches, compared with 19.23% under the historical random-split check.
+
 ## 1. Goal
 
 A chatbot that answers student questions about college subjects (Physics, Chemistry, Biology, Math, Computer Science).

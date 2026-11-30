@@ -1,0 +1,3 @@
+split,test rows with a train neighbour ≥ 0.93,≥ 0.97
+group-aware (ours),0.0,0.0
+naive random,0.19229991915925626,0.019098625707356508

@@ -1,0 +1,45 @@
+{
+  "seed": 42,
+  "dataset_revisions": {
+    "math": "c1b9a23cfbb77b34668df5705b6e8832a06046c1",
+    "physics": "a7a962cb4da69bc7c9d1a41231066cffc5eec93d",
+    "chemistry": "16b27e68de06f5ae6958111834efb7a90a8b8d81",
+    "biology": "47548972e88339ce263dd4b3efe234cfebfbbd64",
+    "cs": "5ce5373dcaed72457e1b61860d7368dca0f10179"
+  },
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "raw_rows": 140010,
+  "clean_rows": 132407,
+  "split_counts": {
+    "train": 92685,
+    "test": 19861,
+    "val": 19861
+  },
+  "reproduction": {
+    "raw_rows_match": true,
+    "clean_rows_match": true,
+    "split_counts_match": true,
+    "grouped_test_neighbor_rate": 0.0,
+    "random_test_neighbor_rate": 0.19229991915925626,
+    "physics_recall_unbalanced": 0.9181725196045005,
+    "physics_recall_smote": 0.9348789635185817
+  },
+  "split_sha256": "7bbc52a3eac9d16cfc04d50011c1f361118a62bd5367ba33b06d58fabef0ef01",
+  "embedding_sha256": "30aaca27f7e96007047ac6a59581a60d0bda62e1fa2ad682e37e11e3648ba803",
+  "processed_sha256": "3935c6b1955e44a14165425269d72e9aba0a43651089659f279805d15e36b1a5",
+  "raw_files": {
+    "stackexchange/cs.stackexchange.com.jsonl.gz": "cf623c129660b723dba36fd218d3dabbf0a501a1f9c98ae401ffc3aa06dad2e8",
+    "camel-ai/chemistry/chemistry.zip": "71df9418906d88acf5fbdc810290ec99b221487b8e39536c7b7fa7fc602d4fc5",
+    "camel-ai/math/math.zip": "f9eace999d61a6ddbc07041c437e1ceda0de674bd3e029fffffd0344010392eb",
+    "camel-ai/physics/physics.zip": "b0f8d6db26d71fda8aa11bd5070915613c51086f4e24adad76f0e9d47a34a927",
+    "camel-ai/biology/biology.zip": "0c4dd11eb3708573b77ad39c5475d85258a4e6673c4fa7f2702c22c43a6925ab"
+  },
+  "packages": {
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "imbalanced-learn": "0.14.2",
+    "sentence-transformers": "6.3.0"
+  }
+}

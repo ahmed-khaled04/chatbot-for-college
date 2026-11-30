@@ -1,0 +1,6 @@
+input,style_only_CS_F1,style_only_macro_F1,content_macro_F1
+raw (uncleaned),0.859,0.581,0.982
+"clean, cap=none",0.771,0.547,0.982
+"clean, cap=64",0.75,0.533,0.981
+"clean, cap=32",0.563,0.467,0.978
+"clean, cap=24",0.494,0.43,0.976
