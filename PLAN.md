@@ -8,6 +8,8 @@ The starting assessment and the frozen independent question set were committed i
 
 The rebuild reproduced 140,010 raw and 132,407 cleaned records. The split contained 92,685 training, 19,861 validation, and 19,861 test rows. No group crossed a split. The test-to-train cosine check at 0.93 found zero matches, compared with 19.23% under the historical random-split check.
 
+Step 6 reproduced the validation Physics recall increase from 91.82% to 93.49%. Step 7 selected TF-IDF with Linear SVM after five group-aware folds. Mean macro-F1 was 0.9791. Validation macro-F1 rose from 0.9611 at 9,635 training rows to 0.9819 at 92,685 rows. A fresh process reproduced all 20 saved probe predictions. The MiniLM MLP reached the 40-iteration cap in each fold.
+
 ## 1. Goal
 
 A chatbot that answers student questions about college subjects (Physics, Chemistry, Biology, Math, Computer Science).
@@ -71,7 +73,7 @@ Why this design:
 | **5. Visualisations** | `05_visualisations.ipynb` | 9 groups: balance, KDE, top terms, correlation heatmap, pairplot, problems heatmap + duplicate flags, funnel, t-SNE, style-leakage check. A style-only classifier gets CS F1 0.86 → leakage confirmed. |
 | **5b. Cleaning + split** | `05b_text_cleaning_split.ipynb` | Removed source fingerprints (HTML, quotes, generator preambles, markdown, LaTeX). Classifier input capped at 32 words (style-only CS F1 0.86 → 0.56, content F1 0.978). Group-aware stratified 70/15/15 split: test↔train near-duplicate leakage 0.00% (vs 19.2% for a random split). |
 | **6. Imbalance** | `06_imbalance.ipynb` | 2.45 : 1 (moderate). Compared none / class weights / undersampling / oversampling / SMOTE / ADASYN on the train split. Paired bootstrap: **SMOTE** is the only strategy with a significant weakest-class gain (physics recall +1.7 pts) and no significant macro-F1 loss. |
-| **7. Over/underfitting** | `07_fit_diagnostics.ipynb` | *To do:* stratified group CV, train/val gap, learning curves, L2 (`C`) and dropout/early stopping for the MLP head, richer features if it underfits. |
+| **7. Over/underfitting** | `07_fit_diagnostics.ipynb` | Six candidates compared with five group-aware folds. Training-fold SMOTE applied to dense candidates. TF-IDF Linear SVM selected at 0.9791 mean macro-F1. The final learning-curve gap was 0.0166. |
 | **8. Metrics** | `08_evaluation.ipynb` | *To do:* accuracy, macro precision/recall/F1, ROC-AUC (OvR), confusion matrix, ROC curves on the **test** split; baseline vs final; retriever Recall@k / MRR. |
 
 ## 5. Models
