@@ -5,7 +5,9 @@ from __future__ import annotations
 import pandas as pd
 
 _LATEX = r"\$|\\[a-zA-Z]+"
-_CODE = r"```|`[^`\n]+`"  # code fences / inline code only (keywords match plain English)
+_CODE = (
+    r"```|`[^`\n]+`"  # code fences / inline code only (keywords match plain English)
+)
 _URL = r"https?://"
 _MARKDOWN = r"(?m)^\s*(#{1,6}\s|[-*]\s|\d+\.\s)|\*\*"
 
