@@ -1,0 +1,91 @@
+subject,tfidf_svm,source,source_id,question
+physics,math,camel-ai/physics,023_002_016,"Sure! Here's a precise problem related to quantum algorithms for optimization problems:
+
+A company needs to transport packages from multiple warehouses to multiple destinations. They want to minimize the total distance traveled while ensuring that each warehouse delivers the required packages to the correct destination. Using the quantum-inspired approach, develop a quantum algorithm to solve this problem and compare its efficiency to classical approaches."
+physics,chemistry,camel-ai/physics,016_011_025,What is the effect of temperature on the stability of Cooper pairs in a superconducting material? Provide experimental evidence to support your explanation.
+physics,biology,camel-ai/physics,025_009_009,"""How does the movement of the hair cells in the cochlea relate to the perception of different frequencies of sound waves, and what physical characteristics of the hair cells contribute to this phenomenon?"""
+physics,chemistry,camel-ai/physics,017_016_011,"What is the relationship between the mechanical properties (e.g. elastic modulus) and molecular structure of biological molecules such as proteins and DNA, and how can this relationship be used to develop new materials with similar properties?"
+chemistry,physics,camel-ai/chemistry,003_018_031,"How does the size of nanoparticles affect their properties, specifically in terms of their optical and magnetic behaviors? Provide a detailed explanation and experimental evidence to support your answer."
+chemistry,physics,camel-ai/chemistry,015_024_029,"""How can quantum computing aid in the development of drugs with higher efficiency and lower toxicity?"""
+chemistry,physics,camel-ai/chemistry,003_013_030,What is the change in entropy of a system undergoing an irreversible process that transfers 1500 J of heat from a high-temperature reservoir at 600 K to a low-temperature reservoir at 300 K? Use standard thermodynamic formulas and assume the process is adiabatic.
+chemistry,biology,camel-ai/chemistry,005_018_031,"""How does the breakdown of amino acids differ between humans and bacteria?"""
+biology,chemistry,camel-ai/biology,018_005_030,What is the effect of substrate concentration on the enzymatic activity of lactase?
+biology,chemistry,camel-ai/biology,003_006_025,What is the impact of water pollution on the reproductive success of fish in a local river ecosystem?
+biology,chemistry,camel-ai/biology,010_002_008,How does the quaternary structure of a protein affect its function?
+biology,chemistry,camel-ai/biology,010_001_032,"How does temperature affect the rate of enzyme-catalyzed reactions, and what is the mechanism of enzyme inhibition by competitive, non-competitive and uncompetitive inhibitors?"
+math,cs,camel-ai/math,019_020_052,"What is the time complexity of the following algorithm when n is 100000?
+
+Algorithm:
+
+1. for i from 1 to n:
+2.     for j from 1 to i:
+3.         for k from 1 to j:
+4.             print ""Hello, World!""
+
+A) O(n^3)
+B) O(n^2)
+C) O(n log n)
+D) O(n)"
+math,physics,camel-ai/math,009_024_017,A fluid of density 1000 kg/m³ and viscosity 0.001 Pa.s is flowing through a circular pipe with a radius of 0.02 m at a flow rate of 0.1 m³/s. Find the velocity and shear stress at a distance of 0.01 m from the center of the pipe using the Navier-Stokes equations for turbulence modeling.
+math,cs,camel-ai/math,019_019_010,"What is the minimum number of states required to construct a deterministic finite automaton (DFA) that accepts the language of all strings over the alphabet {0,1} with an even number of 1's?"
+math,physics,camel-ai/math,023_021_046,"A copper wire has a length of 25 meters and a cross-sectional area of 0.4 mm^2. It carries a current of 5 A and has a resistivity of 1.69 x 10^-8 Ωm. Using the Fourier transform method, determine the amplitude and phase of the electromagnetic field at a distance of 10 meters from the wire."
+cs,physics,stackexchange/cs,1706,"Can normal physics laws be simulated in Digital physics? Physics is defined as the study of an object {matter or energy} with its interaction with other objects:
+
+
+  Physics is the study of matter, energy, and the interaction between them.
+
+
+On the other hand, Digital physics is  based on computations and information.
+
+
+  Digital physics is a collection of theoretical perspectives based on the premise that the universe is, at heart, describable by information, and is therefore computable.
+
+
+If we have a universal computer {a universal turing machine} and a program that can compute the evolution of the universe (Digital Physics) running on it, can this specific program simulate our normal physics laws like the classical mechanics laws or quantum mechanics laws ?
+
+1- Can we simulate a universe with its fundemental laws {i.e physics} and change these laws by a universal computer accordingly ?
+
+2- How a simulation of a universe (if any) with fundemental laws {like physics} would help to further understanding in physics ?
+
+3- Is there any form of universal turing machine to apply these simulation ?"
+cs,math,stackexchange/cs,2221,"Finding a maximal set of nonintersecting line segments in a unit circle Let P be a set of n points that divides the unit circle into equal pieces. Let S be a set of m line segments such that their end points are points in P. The points aren't unique per line, meaning several lines can share points.
+I need to find the biggest subset of S of non intersecting lines. Lines that share an end point are treated as intersecting.
+
+
+
+In the great piece of art above, n = 3 and m = 2, connecting all dots will form an equilateral triangle, and the two lines are intersecting.
+
+What I tried doing is to apply dynamic programming, but I can't formulate a recursive relation. I tried enumerating the point P = {1,2,...,n} and claiming something like ""Let C[k] be the largest subset using only point from 1 to k etc..."" but couldn't relate it to k - 1, plus I didn't take advantage of the fact the the points divide the circle into equal pieces.
+
+Any clues\help will be vastly appreciated. :)"
+cs,math,stackexchange/cs,3085,"Average number of inspections Consider a set of n elements whose key values are $$0, 1, ..., n−1.$$ Let $p(i) (0 ≤ i ≤ n−1) $ be the probability that the element with key i is searched. Assume the following distribution of $p(i)’s$:
+
+$$p(i) =
+\begin{cases}
+1/2^{n−1},  &amp; \text{if i = 0} \\
+1/2^i, &amp; \text{otherwise}
+\end{cases}$$
+
+Assume linear search is used and every search is successful - every element we look for exists.
+
+What is the average number of nodes inspected for a search under random(elements in the linked list are stored in a random order) organisation and what is the average number of nodes if sorted based on their decreasing probability(i.e., it starts with the element ‘1’, followed by element ‘2’, then ‘3’, and so on, with the last node containing element ‘0’.) for large values of n?
+
+I know the answer for the first part is surely not $n/2$(since the probability is not the same for all of the elements) but I do not really know much more than that... but when sorted, I suspect it should be something close to $$\sum_{i=1}^{n-1} i*{1/2^{i}} + n * 1/2^{n-1}$$ because it takes one comparison to get to first element, two to the second, etc. and the last one takes n comparisons times the probability of 0. I also found the $$\sum_{i=o}^{∞} a*b^a = b/(1-b)^2$$ which in this case would be equal to 2 (b = 1/2) but I have no clue how to tackle the edge case - '0'. :(
+
+I am also aware of this thread but there each of the numbers had the same probability and it is not exactly the same.
+
+I hope to find an answer to this as it has been bothering me for quite a while and I am truly curious about the result.
+Any hint will be greatly appreciated!"
+cs,math,stackexchange/cs,3510,"Round-Robin Scheduler - What exactly is the quantum time used for? Suppose you have three stages for a job:
+
+Creation stage = the job gets created
+
+Executing stage = the job is executed/served
+
+Finishing stage = the job is ""marked"" as finished.
+
+Now, say the quantum time for a round-robin scheduler is 100ms. From what I understand, the 100ms is spent on the executing stage. Am I right to assume that the creation and finishing stage is OS stuff, and what really the quantum time is used on, is the executing time?
+
+I'm a bit confused because I'm trying to write a model, and for the scheduler I'm trying to figure out whether ""job 1 was created"" counts as a ""turn"" or consumption of quantum time for that given job. So, if ""job 1 was created"" happens, then it switches to ""executing job2"".
+
+I might be mixing up OS tasks and CPU execution here."

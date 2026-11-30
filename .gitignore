@@ -27,6 +27,7 @@ data/processed/*
 # --- Models / artifacts ---
 models/*
 !models/.gitkeep
+/reports/results/test_predictions.parquet
 *.pt
 *.pth
 *.bin

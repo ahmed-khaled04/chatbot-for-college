@@ -1,0 +1,51 @@
+split,subject,question,expected,tfidf_nb,tfidf_nb_forum,tfidf_svm,tfidf_svm_forum
+final,physics,A cart of mass 3 kg accelerates at 4 m/s². What net force acts on it?,Newton's second law gives 3 times 4 or 12 N.,math,cs,math,cs
+final,physics,Why do a feather and a coin fall together in a vacuum?,Without air resistance the same gravitational acceleration acts on both.,cs,cs,cs,cs
+final,physics,What happens to a wave's speed when its frequency doubles at constant wavelength?,Speed equals frequency times wavelength so speed doubles.,physics,cs,physics,cs
+final,physics,How does doubling the distance between two point charges affect their electric force?,With fixed charges Coulomb's inverse-square law reduces force to a quarter.,physics,cs,math,cs
+final,physics,Why does a skater spin faster after drawing in their arms?,With negligible external torque angular momentum is conserved while moment of inertia decreases.,cs,cs,cs,cs
+final,physics,When is the work done by a constant force zero despite motion?,When the force is perpendicular to displacement its dot product is zero.,math,cs,physics,cs
+final,physics,Why is sound unable to cross empty space?,Sound is a mechanical wave and requires a material medium.,cs,cs,cs,cs
+final,physics,How much current flows through 6 ohms connected across 12 volts?,Ohm's law gives 12 divided by 6 or 2 A.,math,cs,physics,cs
+final,physics,Why does an induced current oppose the change in magnetic flux?,"Lenz's law sets its direction to oppose the flux change, consistent with energy conservation.",physics,cs,cs,cs
+final,physics,Why can a convex lens focus parallel light rays?,Refraction at its curved surfaces bends parallel rays toward the focal point.,physics,cs,cs,cs
+final,chemistry,What distinguishes a covalent bond from an ionic bond?,Covalent bonding shares electrons; ionic bonding attracts oppositely charged ions.,chemistry,cs,chemistry,cs
+final,chemistry,How many moles of solute are in 0.5 litres of a 2 molar solution?,"Moles equal molarity times litres, giving 1 mole.",chemistry,cs,chemistry,cs
+final,chemistry,Why does increasing the temperature usually increase the rate of a reaction?,A larger fraction of particles can overcome the activation energy.,chemistry,chemistry,chemistry,cs
+final,chemistry,What does oxidation mean in terms of electrons?,Oxidation is loss of electrons.,physics,cs,cs,cs
+final,chemistry,Why is a water molecule polar although it contains two identical O-H bonds?,The bent geometry prevents its polar bond dipoles from cancelling.,chemistry,cs,chemistry,cs
+final,chemistry,What happens to equilibrium when more reactant is added at fixed temperature?,The system shifts toward products to consume part of the added reactant.,chemistry,cs,chemistry,cs
+final,chemistry,How do strong and weak acids differ in water?,Strong acids ionize nearly completely while weak acids ionize partially.,physics,cs,chemistry,cs
+final,chemistry,Why must a chemical equation be balanced?,The number of atoms of each element is conserved through a reaction.,chemistry,cs,chemistry,cs
+final,chemistry,How does evaporation cool the remaining liquid?,"Higher-energy particles escape, lowering the average kinetic energy of those remaining.",physics,cs,biology,cs
+final,chemistry,What can the position of an element in the same main group tell us?,Main-group elements in a group have similar valence electron configurations and often similar chemical properties.,cs,cs,cs,cs
+final,biology,How does mitosis differ from meiosis in its final products?,Mitosis typically produces two genetically similar cells; meiosis produces four haploid genetically varied cells.,biology,cs,biology,cs
+final,biology,What do ribosomes do in a cell?,They translate messenger RNA into polypeptides.,biology,cs,biology,cs
+final,biology,How does natural selection change a population over generations?,Heritable traits affecting survival and reproductive success can change in frequency.,biology,cs,biology,cs
+final,biology,Why do plants need both photosynthesis and cellular respiration?,Photosynthesis stores energy in sugars; respiration releases usable ATP from them.,biology,cs,biology,cs
+final,biology,What is the role of xylem in a flowering plant?,It transports water and minerals chiefly from roots toward shoots.,biology,cs,biology,cs
+final,biology,How do enzymes speed up reactions inside cells?,They lower the activation energy of the reaction.,biology,cs,biology,cs
+final,biology,What is an ecological food web?,It connects multiple food chains to show feeding relationships and energy transfer.,biology,cs,biology,cs
+final,biology,Why can high temperatures change an enzyme's activity?,"Heat can disrupt its folded structure and alter the active site, reducing activity.",chemistry,cs,cs,cs
+final,biology,How does negative feedback help maintain body temperature?,"A response opposes the original change, such as sweating when body temperature rises.",biology,cs,biology,cs
+final,biology,What distinguishes producers from consumers in an ecosystem?,Producers make organic food from inorganic sources; consumers obtain it from other organisms.,biology,cs,biology,cs
+final,math,"What is the slope of a line through the points (1, 2) and (3, 8)?",Change in y divided by change in x is 6 over 2 or 3.,math,cs,math,cs
+final,math,What is the derivative of x cubed?,The power rule gives 3x squared.,math,cs,math,cs
+final,math,Why can an odd integer never equal twice an integer?,Twice any integer is divisible by two and therefore even.,cs,cs,cs,cs
+final,math,What does the determinant of a two by two matrix represent geometrically?,It is signed area scaling; its absolute value gives the area scale factor.,math,cs,cs,cs
+final,math,How many different orders are possible for four distinct books?,Four factorial equals 24.,math,cs,math,cs
+final,math,When is the product of two real numbers negative?,Exactly one factor is negative and the other positive.,math,cs,cs,cs
+final,math,Why does adding the same constant to every observation leave variance unchanged?,"The mean shifts by the same constant, preserving deviations from the mean.",cs,cs,cs,cs
+final,math,What is the hypotenuse of a right triangle with legs of length 5 and 12?,The Pythagorean theorem gives the square root of 169 or 13.,math,math,math,cs
+final,math,What is the difference between a union and an intersection of sets?,A union contains elements in either set; an intersection contains elements in both.,cs,cs,cs,cs
+final,math,How do you recognize an arithmetic sequence from consecutive terms?,Successive terms have a constant difference.,cs,cs,cs,cs
+final,cs,What is the time complexity of binary search on a sorted array and why?,"Each comparison halves the remaining range, giving logarithmic time.",cs,cs,cs,cs
+final,cs,How does a stack determine which item to pop?,It removes the most recently inserted remaining item.,cs,cs,biology,cs
+final,cs,Why is accessing an array element by index usually constant time?,"Its address is computed directly from base, element size and index.",cs,cs,cs,cs
+final,cs,What difference separates a process from a thread?,A process has its own address space; threads within a process share memory and resources.,cs,cs,cs,cs
+final,cs,How does merge sort combine two sorted halves?,It repeatedly chooses the smaller front item and appends any remainder.,cs,cs,cs,cs
+final,cs,What condition defines a cycle in a directed graph?,A nonempty path follows directed edges back to its starting vertex.,cs,cs,cs,cs
+final,cs,Why might a linked list take longer to find its middle item than an array?,A list requires traversing links while an array can index the middle directly.,cs,cs,cs,cs
+final,cs,What does a topological ordering guarantee for every directed edge?,The source appears before its destination in an ordering of a directed acyclic graph.,cs,cs,cs,cs
+final,cs,What is the central idea of dynamic programming?,Solve and reuse overlapping subproblems to construct a larger solution.,cs,cs,cs,cs
+final,cs,How does a priority queue choose the next item to remove?,It chooses according to the highest priority under its ordering.,cs,cs,cs,cs
