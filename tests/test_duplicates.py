@@ -38,3 +38,14 @@ def test_deduplicate_pipeline():
     assert flags["subject_conflict"].tolist() == [0, 0, 0, 1, 1, 0, 0]
     assert flags["near_dup"].tolist() == [0, 0, 0, 0, 0, 0, 1]
     assert out.question.tolist() == ["A?", "C?"]
+
+
+def test_regroup_merges_old_groups_and_new_pairs():
+    from chatbot_college.data.duplicates import regroup
+
+    emb = np.eye(5, dtype=np.float32)
+    emb[4] = emb[3]  # rows 3 and 4 are now identical in the new embedding
+    old = np.array([0, 0, 1, 2, 3])  # rows 0 and 1 were already grouped
+    g = regroup(emb, old, threshold=0.99)
+    assert g[0] == g[1] and g[3] == g[4]
+    assert len({g[0], g[2], g[3]}) == 3

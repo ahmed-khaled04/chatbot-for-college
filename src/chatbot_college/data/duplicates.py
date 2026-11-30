@@ -114,3 +114,24 @@ def deduplicate(
     groups = group_ids(n, pairs[pairs.sim >= group_threshold])
     out = df.assign(dup_group=groups)[~flags["drop"].to_numpy()]
     return out.reset_index(drop=True), flags
+
+
+def regroup(
+    emb: np.ndarray, old_groups: np.ndarray, threshold: float = 0.93
+) -> np.ndarray:
+    """Merge existing groups with near-duplicate pairs found in a *new* embedding.
+
+    Needed after cleaning/truncation: texts that differed only in stripped formatting
+    or in words past the cap become near-identical and must share a split group.
+    """
+    n = len(emb)
+    pairs = near_duplicate_pairs(emb, threshold=threshold)
+    first = (
+        pd.Series(np.arange(n))
+        .groupby(np.asarray(old_groups))
+        .transform("min")
+        .to_numpy()
+    )
+    same = first != np.arange(n)
+    old = pd.DataFrame({"i": first[same], "j": np.arange(n)[same], "sim": 1.0})
+    return group_ids(n, pd.concat([pairs, old], ignore_index=True))
