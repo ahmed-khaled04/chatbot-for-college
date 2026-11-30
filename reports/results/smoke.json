@@ -1,0 +1,52 @@
+{
+  "backend": "ollama",
+  "subjects": [
+    {
+      "expected": "physics",
+      "detected": "physics",
+      "question": "What changes in a light wave as it enters glass from air?",
+      "mode": "generated",
+      "source_ids": [
+        "009_022_028"
+      ]
+    },
+    {
+      "expected": "chemistry",
+      "detected": "chemistry",
+      "question": "How does a buffer resist a small addition of acid?",
+      "mode": "generated",
+      "source_ids": [
+        "020_012_016"
+      ]
+    },
+    {
+      "expected": "biology",
+      "detected": "biology",
+      "question": "Which organelle performs most aerobic ATP production in a typical animal cell?",
+      "mode": "generated",
+      "source_ids": [
+        "008_001_024"
+      ]
+    },
+    {
+      "expected": "math",
+      "detected": "math",
+      "question": "What is the probability of rolling an even number on one fair six-sided die?",
+      "mode": "generated",
+      "source_ids": [
+        "006_004_022"
+      ]
+    },
+    {
+      "expected": "cs",
+      "detected": "cs",
+      "question": "Why does binary search require sorted input?",
+      "mode": "generated",
+      "source_ids": [
+        "21421"
+      ]
+    }
+  ],
+  "streamlit_override_history_clear": "passed",
+  "unavailable_generator_fallback": "passed"
+}

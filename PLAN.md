@@ -14,6 +14,8 @@ Step 8 measured 98.26% accuracy, 0.9791 macro-F1, and 0.9991 macro one-vs-rest A
 
 The answering pipeline uses a training-only MiniLM index and Ollama `llama3.1:8b`. The development set selected a 0.56 threshold. On final queries with the expected subject supplied, MiniLM had a 54% top-five hit rate and TF-IDF had 32%. The release replay answered 21/50 in-scope questions. The review marked 19 correct and 17 fully grounded. All five out-of-scope questions received an abstention. The first run and the revised worked-example checks are documented in the [project report](reports/project_report.md).
 
+The local Streamlit app passed the live browser check and the end-to-end smoke test with saved artifacts. Development probes returned cited answers for all five subjects. Subject override, history clearing, and the unavailable-generator fallback passed. The full test suite passed 27 tests. The verified recording is in [reports/demo.mp4](reports/demo.mp4).
+
 ## 1. Goal
 
 A chatbot that answers student questions about college subjects (Physics, Chemistry, Biology, Math, Computer Science).
@@ -28,13 +30,13 @@ user question
 text cleaning (same pipeline as training; classifier sees the first 32 words)
    │
    ▼
-[Model A] Subject classifier ──► predicted subject + confidence
+[Model A] Subject classifier ──► predicted subject
    │                                (graded ML part: steps 6–8 apply here)
    ▼
 [Model B] Semantic retriever (MiniLM embeddings + exact cosine top-k), searched within that subject
    │
    ▼
-top-k similar Q&A pairs ──► similarity < threshold ? "I'm not sure", plus closest topics
+top-k similar Q&A pairs ──► abstain when evidence is insufficient
    │
    ▼
 [Model C] Local Ollama generator writes the answer from question + top-k context (RAG)
@@ -82,7 +84,7 @@ Why this design:
 
 ## 5. Models
 
-| Role | Baseline | Final candidates |
+| Role | Baseline | Selected implementation |
 |---|---|---|
 | Subject classifier | Dummy majority and TF-IDF Multinomial Naive Bayes | TF-IDF Linear SVM on the cleaned 32-word input |
 | Retriever | TF-IDF cosine | Exact cosine search over `all-MiniLM-L6-v2` training embeddings |
@@ -115,7 +117,7 @@ Rebuild the data: `uv run python -m chatbot_college.data.load`, then run noteboo
 | **1** | Datasets, loader + unified schema, steps 1–3 | ✅ done |
 | **2** | Steps 4–6, cleaning pipeline, group-aware split | ✅ done |
 | **3** | Subject classifier, Steps 7–8, retrieval benchmark, local answering system | ✅ done |
-| **4** | `bot.py` + Streamlit UI, threshold tuning, generator evaluation (ROUGE/BERTScore), README, slides, demo video, buffer | ⏳ |
+| **4** | Streamlit app, smoke test, reproducible README, report, slide-ready content, and verified demo recording | ✅ done |
 
 **Open items**
 - Collect a larger student-authored benchmark and prioritize short Physics and Mathematics questions. The current set contains 20 independently phrased assistant-authored questions per subject.
