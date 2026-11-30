@@ -1,0 +1,112 @@
+split	subject	question	expected
+dev	physics	Why does a passenger lurch forward when a bus stops suddenly?	Inertia keeps the passenger moving until an external force slows them.
+dev	physics	How does doubling the speed of a cart change its kinetic energy?	For fixed mass kinetic energy scales with speed squared and quadruples.
+dev	physics	Why do astronauts appear weightless in orbit?	Both spacecraft and astronauts are in continuous free fall.
+dev	physics	What changes in a light wave as it enters glass from air?	Speed and wavelength decrease and frequency stays fixed.
+dev	physics	What decides whether static friction reaches its maximum?	Static friction adjusts to the required force up to the coefficient times the normal force.
+dev	physics	Where does a pendulum move fastest and why?	At the lowest point potential energy is smallest and kinetic energy largest.
+dev	physics	Why do two equal resistors in parallel draw more current than one?	Equal parallel resistors halve the resistance at the same applied voltage.
+dev	physics	What distinguishes heat from temperature?	Heat is energy transferred due to temperature difference. Temperature describes thermal state.
+dev	physics	How does the pitch of a siren change when it moves toward a stationary listener?	Wavefronts arrive closer together and observed frequency increases.
+dev	physics	Why does a broad snowshoe help a person stay above soft snow?	The same weight over a larger area reduces pressure.
+final	physics	A cart of mass 3 kg accelerates at 4 m/s². What net force acts on it?	Newton's second law gives 3 times 4 or 12 N.
+final	physics	Why do a feather and a coin fall together in a vacuum?	Without air resistance the same gravitational acceleration acts on both.
+final	physics	What happens to a wave's speed when its frequency doubles at constant wavelength?	Speed equals frequency times wavelength so speed doubles.
+final	physics	How does doubling the distance between two point charges affect their electric force?	With fixed charges Coulomb's inverse-square law reduces force to a quarter.
+final	physics	Why does a skater spin faster after drawing in their arms?	With negligible external torque angular momentum is conserved while moment of inertia decreases.
+final	physics	When is the work done by a constant force zero despite motion?	When the force is perpendicular to displacement its dot product is zero.
+final	physics	Why is sound unable to cross empty space?	Sound is a mechanical wave and requires a material medium.
+final	physics	How much current flows through 6 ohms connected across 12 volts?	Ohm's law gives 12 divided by 6 or 2 A.
+final	physics	Why does an induced current oppose the change in magnetic flux?	Lenz's law sets its direction to oppose the flux change, consistent with energy conservation.
+final	physics	Why can a convex lens focus parallel light rays?	Refraction at its curved surfaces bends parallel rays toward the focal point.
+dev	chemistry	What does a catalyst do to the energy barrier of a reaction?	It supplies a pathway with lower activation energy.
+dev	chemistry	Why do sodium and chloride form an ionic bond?	Oppositely charged ions attract after electron transfer.
+dev	chemistry	How does dilution with water affect the concentration of a dissolved solute?	The amount of solute stays fixed while volume increases, lowering concentration.
+dev	chemistry	What distinguishes isotopes of a given element?	They share a proton count but have different neutron counts.
+dev	chemistry	Why can water form hydrogen bonds?	Its polar O-H bonds and oxygen lone pairs allow intermolecular attraction.
+dev	chemistry	How is the limiting reactant identified from a balanced equation?	Compare available moles relative to stoichiometric coefficients; the smallest determines the yield.
+dev	chemistry	What happens at dynamic equilibrium in a closed reaction vessel?	Forward and reverse reactions continue at equal rates, giving constant concentrations.
+dev	chemistry	What does a negative enthalpy change tell us?	The process releases heat at constant pressure.
+dev	chemistry	How does a buffer resist a small addition of acid?	The conjugate base consumes added hydrogen ions and limits the change in pH.
+dev	chemistry	Why do noble gases usually react so little?	Their filled valence shells are relatively stable.
+final	chemistry	What distinguishes a covalent bond from an ionic bond?	Covalent bonding shares electrons; ionic bonding attracts oppositely charged ions.
+final	chemistry	How many moles of solute are in 0.5 litres of a 2 molar solution?	Moles equal molarity times litres, giving 1 mole.
+final	chemistry	Why does increasing the temperature usually increase the rate of a reaction?	A larger fraction of particles can overcome the activation energy.
+final	chemistry	What does oxidation mean in terms of electrons?	Oxidation is loss of electrons.
+final	chemistry	Why is a water molecule polar although it contains two identical O-H bonds?	The bent geometry prevents its polar bond dipoles from cancelling.
+final	chemistry	What happens to equilibrium when more reactant is added at fixed temperature?	The system shifts toward products to consume part of the added reactant.
+final	chemistry	How do strong and weak acids differ in water?	Strong acids ionize nearly completely while weak acids ionize partially.
+final	chemistry	Why must a chemical equation be balanced?	The number of atoms of each element is conserved through a reaction.
+final	chemistry	How does evaporation cool the remaining liquid?	Higher-energy particles escape, lowering the average kinetic energy of those remaining.
+final	chemistry	What can the position of an element in the same main group tell us?	Main-group elements in a group have similar valence electron configurations and often similar chemical properties.
+dev	biology	Why do plant cells need a cell wall?	It provides structural support and helps withstand internal turgor pressure.
+dev	biology	Which organelle performs most aerobic ATP production in a typical animal cell?	Mitochondria generate most ATP during aerobic respiration.
+dev	biology	How do roots obtain water across a selectively permeable membrane?	Water moves by osmosis down a water potential gradient.
+dev	biology	What does chlorophyll contribute to photosynthesis?	It absorbs light energy for the light-dependent reactions.
+dev	biology	What moves from the leaves to growing tissues through the phloem?	Phloem transports sugars and other organic solutes from sources to sinks.
+dev	biology	What is the difference between a population and a community in ecology?	A population contains one species in an area; a community contains populations of multiple species.
+dev	biology	How does the structure of a red blood cell aid oxygen transport?	Its biconcave shape supports rapid diffusion and hemoglobin binds oxygen.
+dev	biology	Why do leaves have stomata?	Pores enable gas exchange and regulate water loss.
+dev	biology	What happens to homologous chromosomes in the first division of meiosis?	Homologous pairs separate into different daughter cells.
+dev	biology	Why are decomposers important in a forest?	They break down dead organic matter and recycle nutrients.
+final	biology	How does mitosis differ from meiosis in its final products?	Mitosis typically produces two genetically similar cells; meiosis produces four haploid genetically varied cells.
+final	biology	What do ribosomes do in a cell?	They translate messenger RNA into polypeptides.
+final	biology	How does natural selection change a population over generations?	Heritable traits affecting survival and reproductive success can change in frequency.
+final	biology	Why do plants need both photosynthesis and cellular respiration?	Photosynthesis stores energy in sugars; respiration releases usable ATP from them.
+final	biology	What is the role of xylem in a flowering plant?	It transports water and minerals chiefly from roots toward shoots.
+final	biology	How do enzymes speed up reactions inside cells?	They lower the activation energy of the reaction.
+final	biology	What is an ecological food web?	It connects multiple food chains to show feeding relationships and energy transfer.
+final	biology	Why can high temperatures change an enzyme's activity?	Heat can disrupt its folded structure and alter the active site, reducing activity.
+final	biology	How does negative feedback help maintain body temperature?	A response opposes the original change, such as sweating when body temperature rises.
+final	biology	What distinguishes producers from consumers in an ecosystem?	Producers make organic food from inorganic sources; consumers obtain it from other organisms.
+dev	math	What is the derivative of the square of a variable with respect to itself?	The power rule gives 2x for x squared.
+dev	math	How do you find the arithmetic mean of a list of values?	Add the values and divide by their count.
+dev	math	When do two nonvertical lines in the plane have the same direction?	They have equal slopes.
+dev	math	What does it mean for two events to be independent?	The probability of their intersection is the product of their probabilities.
+dev	math	How can the dot product show that two nonzero vectors are perpendicular?	Their dot product is zero.
+dev	math	What is the sum of the interior angles of a Euclidean triangle?	The angles sum to 180 degrees or pi radians.
+dev	math	What condition makes a square matrix invertible?	Its determinant must be nonzero, equivalently it must have full rank.
+dev	math	How is the median found when a sorted sample contains an even number of values?	Average the two central values.
+dev	math	What is the probability of rolling an even number on one fair six-sided die?	Three of six outcomes are even, giving one half.
+dev	math	How does the area of a circle change when its radius triples?	Area scales as radius squared, giving a factor of nine.
+final	math	What is the slope of a line through the points (1, 2) and (3, 8)?	Change in y divided by change in x is 6 over 2 or 3.
+final	math	What is the derivative of x cubed?	The power rule gives 3x squared.
+final	math	Why can an odd integer never equal twice an integer?	Twice any integer is divisible by two and therefore even.
+final	math	What does the determinant of a two by two matrix represent geometrically?	It is signed area scaling; its absolute value gives the area scale factor.
+final	math	How many different orders are possible for four distinct books?	Four factorial equals 24.
+final	math	When is the product of two real numbers negative?	Exactly one factor is negative and the other positive.
+final	math	Why does adding the same constant to every observation leave variance unchanged?	The mean shifts by the same constant, preserving deviations from the mean.
+final	math	What is the hypotenuse of a right triangle with legs of length 5 and 12?	The Pythagorean theorem gives the square root of 169 or 13.
+final	math	What is the difference between a union and an intersection of sets?	A union contains elements in either set; an intersection contains elements in both.
+final	math	How do you recognize an arithmetic sequence from consecutive terms?	Successive terms have a constant difference.
+dev	cs	Why does binary search require sorted input?	The comparison uses ordering to discard an entire half safely.
+dev	cs	What distinguishes a queue from a stack?	A queue removes in first-in first-out order and a stack in last-in first-out order.
+dev	cs	How does memoization avoid repeated work?	It caches results by input and reuses them for repeated subproblems.
+dev	cs	What does a base case do in a recursive function?	It ends recursion directly for a simple input.
+dev	cs	What is a collision in a hash table?	Distinct keys map to the same bucket or index.
+dev	cs	Why does breadth-first search find a shortest path in an unweighted graph?	It visits vertices in order of increasing edge distance.
+dev	cs	What is a stable sorting algorithm?	It preserves the relative order of records with equal keys.
+dev	cs	What does a primary key identify in a relational table?	It uniquely identifies a row.
+dev	cs	How does an adjacency list represent a graph?	Each vertex stores its neighboring vertices or incident edges.
+dev	cs	What is a loop invariant used for in algorithm design?	A property stays true before and after iterations and helps prove correctness.
+final	cs	What is the time complexity of binary search on a sorted array and why?	Each comparison halves the remaining range, giving logarithmic time.
+final	cs	How does a stack determine which item to pop?	It removes the most recently inserted remaining item.
+final	cs	Why is accessing an array element by index usually constant time?	Its address is computed directly from base, element size and index.
+final	cs	What difference separates a process from a thread?	A process has its own address space; threads within a process share memory and resources.
+final	cs	How does merge sort combine two sorted halves?	It repeatedly chooses the smaller front item and appends any remainder.
+final	cs	What condition defines a cycle in a directed graph?	A nonempty path follows directed edges back to its starting vertex.
+final	cs	Why might a linked list take longer to find its middle item than an array?	A list requires traversing links while an array can index the middle directly.
+final	cs	What does a topological ordering guarantee for every directed edge?	The source appears before its destination in an ordering of a directed acyclic graph.
+final	cs	What is the central idea of dynamic programming?	Solve and reuse overlapping subproblems to construct a larger solution.
+final	cs	How does a priority queue choose the next item to remove?	It chooses according to the highest priority under its ordering.
+dev	outside	Can you reserve a table for me this evening?	Abstain.
+dev	outside	What is the price of a train ticket to Alexandria today?	Abstain.
+dev	outside	Write a birthday greeting for my cousin.	Abstain.
+dev	outside	Who won yesterday's local football match?	Abstain.
+dev	outside	Can you check when my passport expires?	Abstain.
+final	outside	Can you tell me my university registration appointment time?	Abstain.
+final	outside	What movies are playing at my nearest cinema tonight?	Abstain.
+final	outside	Please order a vegetarian pizza for delivery.	Abstain.
+final	outside	Which platform will my train leave from this morning?	Abstain.
+final	outside	What is my current bank balance?	Abstain.
+
