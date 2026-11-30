@@ -1,7 +1,6 @@
 # --- Claude Code (local only, never commit) ---
 CLAUDE.md
 CLAUDE.local.md
-PLAN.md
 .claude/
 
 # --- Python ---
